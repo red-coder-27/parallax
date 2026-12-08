@@ -1,0 +1,18 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "composite": false,
+    "rootDir": "..",
+    "rewriteRelativeImportExtensions": false,
+    "types": ["node"],
+    "exactOptionalPropertyTypes": false
+  },
+  "include": [
+    "../src/**/*.test.ts",
+    "../src/shared/**/*.ts",
+    "../src/server/**/*.ts",
+    "../src/client/game/cameraInput.ts",
+    "../tools/**/*.ts"
+  ]
+}
